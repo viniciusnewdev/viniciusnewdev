@@ -7,7 +7,7 @@ Oi, eu sou o Vini. Faço sites e aplicativos com IA, quase sempre para resolver 
 <a href="https://huntanother.vercel.app/"><img src="imagens/hunt-another.svg" width="49%" alt="Hunt Another: o caderno de caçada de quem joga Tibia. No ar."></a>
 <a href="https://degrau-xadrez.vercel.app/"><img src="imagens/degrau.svg" width="49%" alt="Degrau: xadrez por nível, do iniciante ao Stockfish. No ar."></a>
 <img src="imagens/tony.svg" width="49%" alt="Tony: meu assistente de voz para Windows. Roda no meu PC.">
-<img src="imagens/naninha.svg" width="49%" alt="Naninha: o app da rotina do neném, que avisa a hora do sono. Versão 1.3 no Android.">
+<img src="imagens/soninho.svg" width="49%" alt="Soninho: o app da rotina do neném, que avisa a hora do sono. Versão 1.3 no Android.">
 <a href="https://life-os-vini.vercel.app/"><img src="imagens/life-os.svg" width="49%" alt="Life OS: rotina, finanças e metas com comandos de voz. No ar."></a>
 
 **Para abrir agora:** [Meu portfólio](https://portfolio-do-vini.vercel.app/), [Hunt Another](https://huntanother.vercel.app/), [Degrau](https://degrau-xadrez.vercel.app/) e [Life OS](https://life-os-vini.vercel.app/)
