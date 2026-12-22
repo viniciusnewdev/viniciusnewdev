@@ -8,7 +8,8 @@ Oi, eu sou o Vini. Faço sites e aplicativos com IA, quase sempre para resolver 
 <a href="https://degrau-xadrez.vercel.app/"><img src="imagens/degrau.svg" width="49%" alt="Degrau: xadrez por nível, do iniciante ao Stockfish. No ar."></a>
 <img src="imagens/tony.svg" width="49%" alt="Tony: meu assistente de voz para Windows. Roda no meu PC.">
 <img src="imagens/naninha.svg" width="49%" alt="Naninha: mamadas, sono e fraldas do neném num lugar só. Em progresso.">
+<a href="https://life-os-vini.vercel.app/"><img src="imagens/life-os.svg" width="49%" alt="Life OS: rotina, finanças e metas com comandos de voz. No ar."></a>
 
-**Para abrir agora:** [Meu portfólio](https://portfolio-do-vini.vercel.app/), [Hunt Another](https://huntanother.vercel.app/) e [Degrau](https://degrau-xadrez.vercel.app/)
+**Para abrir agora:** [Meu portfólio](https://portfolio-do-vini.vercel.app/), [Hunt Another](https://huntanother.vercel.app/), [Degrau](https://degrau-xadrez.vercel.app/) e [Life OS](https://life-os-vini.vercel.app/)
 
 **O que eu uso:** TypeScript, JavaScript, React, Supabase, Vercel, Claude e Codex
