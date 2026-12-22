@@ -1,0 +1,14 @@
+<img src="imagens/vini.svg" width="100%" alt="Vini">
+
+### Eu invento, a IA me ajuda a construir.
+
+Oi, eu sou o Vini. Faço sites e aplicativos com IA, quase sempre para resolver alguma coisa do meu dia a dia.
+
+<a href="https://huntanother.vercel.app/"><img src="imagens/hunt-another.svg" width="49%" alt="Hunt Another: o caderno de caçada de quem joga Tibia. No ar."></a>
+<a href="https://degrau-xadrez.vercel.app/"><img src="imagens/degrau.svg" width="49%" alt="Degrau: xadrez por nível, do iniciante ao Stockfish. No ar."></a>
+<img src="imagens/tony.svg" width="49%" alt="Tony: meu assistente de voz para Windows. Roda no meu PC.">
+<img src="imagens/naninha.svg" width="49%" alt="Naninha: mamadas, sono e fraldas do neném num lugar só. Em progresso.">
+
+**Para abrir agora:** [Hunt Another](https://huntanother.vercel.app/) e [Degrau](https://degrau-xadrez.vercel.app/)
+
+**O que eu uso:** TypeScript, JavaScript, React, Supabase, Vercel, Claude e Codex
