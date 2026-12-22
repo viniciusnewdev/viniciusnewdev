@@ -1,4 +1,4 @@
-<a href="https://portfolio-do-vini.vercel.app/"><img src="imagens/vini.svg" width="100%" alt="Vini. Abrir o portfólio"></a>
+<a href="https://portfolio-do-vini.vercel.app/"><img src="imagens/mago.svg" width="100%" alt="Um mago de chapéu roxo solta magia num dragão. Abrir o portfólio"></a>
 
 ### Eu invento, a IA me ajuda a construir.
 
