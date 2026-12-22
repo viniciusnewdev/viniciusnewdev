@@ -1,4 +1,4 @@
-<a href="https://portfolio-do-vini.vercel.app/"><img src="imagens/mago.svg" width="100%" alt="Um mago de chapéu roxo solta magia num dragão. Abrir o portfólio"></a>
+<a href="https://portfolio-do-vini.vercel.app/"><img src="imagens/galaxia.svg" width="100%" alt="Pontos de luz formam o símbolo do Claude, um chapéu de mago, uma espada e uma dama de xadrez. Abrir o portfólio"></a>
 
 ### Eu invento, a IA me ajuda a construir.
 
